@@ -1,4 +1,4 @@
-= Sections
+= Section Titles and Levels
 
 Sections partition the document into a content hierarchy. Each section begins with a title and ends at the next sibling section, ancestor section, or end of document. Nested section levels must be sequential. A section can be a child of a document or another section, but it cannot be the child of any other block (i.e., you cannot put a section inside of a delimited block or list).
 

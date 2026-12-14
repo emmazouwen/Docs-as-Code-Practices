@@ -15,7 +15,7 @@ For example,
 {doctitle}
 
 ## Subtitle
-When the document title contains a colon followed by a space (: ), the text after the final colon-space sequence is treated as a subtitle.
+When the document title contains a colon followed by a space (``: ``), the text after the final colon-space sequence is treated as a subtitle.
 
 To change the title separator, specify the ``separator`` block attribute above the document title 
 

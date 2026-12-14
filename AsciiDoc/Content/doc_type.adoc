@@ -4,7 +4,7 @@
 :keywords: 
 
 
-The document tyoe (doctype) declares the expected structure of an AsciiDoc document. AsciiDoc defines a fixed set of document types. The default doctype is ``article``, which provides the foundation structure on which other doctypes build.
+The document type (doctype) declares the expected structure of an AsciiDoc document. AsciiDoc defines a fixed set of document types. The default doctype is ``article``, which provides the foundation structure on which other doctypes build.
 
 ## Document types
 
